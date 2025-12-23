@@ -33,6 +33,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 
 import reservationBg from "@assets/stock_images/chinese_restaurant_i_4dff3586.jpg";
+import kungPaoImg from "@assets/Screenshot_20251223-144903_(1)_1766528406743.jpg";
 
 const formSchema = z.object({
   name: z.string().min(2, "El nombre debe tener al menos 2 caracteres"),
@@ -275,7 +276,20 @@ export default function Reservation() {
           </div>
 
           {/* Info Side */}
-          <div className="hidden md:flex w-1/3 bg-[#1C1C1C] p-12 flex-col justify-between text-white">
+          <div className="hidden lg:flex w-1/3 bg-[#1C1C1C] p-8 flex-col justify-between text-white overflow-y-auto max-h-[80vh]">
+            {/* Featured Dish Image */}
+            <div className="mb-8 -mx-8 -mt-8">
+              <img 
+                src={kungPaoImg} 
+                alt="Plato destacado" 
+                className="w-full h-64 object-cover"
+              />
+              <div className="p-6 bg-gradient-to-t from-[#1C1C1C] via-[#1C1C1C]/80 to-transparent absolute bottom-0 left-0 right-0">
+                <h4 className="text-xl font-serif font-bold text-white">Pollo Kung Pao</h4>
+                <p className="text-sm text-gray-400">Nuestro clásico más aclamado</p>
+              </div>
+            </div>
+
             <div>
               <h3 className="text-xl font-serif text-secondary mb-6">Información</h3>
               <div className="space-y-6">

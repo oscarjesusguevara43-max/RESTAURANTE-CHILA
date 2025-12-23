@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button";
 import { Download, Info } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
+import kungPaoImg from "@assets/Screenshot_20251223-144903_(1)_1766528406743.jpg";
 
 type MenuItem = {
   id: string;
@@ -75,6 +76,36 @@ export default function MenuSection() {
             Explora nuestros sabores
           </h2>
         </div>
+
+        {/* Plato Destacado del Chef */}
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.8 }}
+          className="max-w-4xl mx-auto mb-16 grid grid-cols-1 md:grid-cols-2 gap-8 items-center bg-gradient-to-r from-primary/10 to-secondary/10 p-8 rounded-xl border border-white/10"
+        >
+          <div>
+            <Badge className="bg-primary text-white mb-4">PLATO DESTACADO</Badge>
+            <h3 className="text-3xl font-serif font-bold text-white mb-4">
+              Pollo Kung Pao
+            </h3>
+            <p className="text-white/80 font-light text-lg mb-6">
+              Nuestro clásico más aclamado. Trozos de pollo crujiente en salsa de ajo y vinagre, 
+              con cacahuetes tostados, chiles rojos secos y un toque de pimienta de Sichuan. 
+              Una explosión de sabores auténticos de Sichuan que deleitará tu paladar.
+            </p>
+            <p className="text-2xl font-serif font-bold text-secondary">22€</p>
+          </div>
+          <div className="relative">
+            <div className="absolute -top-4 -right-4 w-24 h-24 bg-secondary/20 rounded-full blur-3xl" />
+            <img 
+              src={kungPaoImg} 
+              alt="Pollo Kung Pao Destacado" 
+              className="w-full h-auto rounded-lg shadow-2xl relative z-10 object-cover"
+            />
+          </div>
+        </motion.div>
 
         <Tabs defaultValue="mains" className="w-full max-w-4xl mx-auto" onValueChange={setActiveTab}>
           <TabsList className="grid w-full grid-cols-4 bg-transparent border-b border-white/10 mb-12">
