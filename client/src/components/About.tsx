@@ -24,14 +24,13 @@ export default function About() {
             
             <div className="space-y-6 text-muted-foreground text-lg font-light leading-relaxed">
               <p>
-                Fundado en el vibrante barrio de L'Eixample, Restaurante Chila nació con una misión clara: 
-                traer los sabores auténticos de la China imperial a Valencia, fusionándolos con 
-                la elegancia de la alta cocina contemporánea.
+                En el corazón vibrante de L'Eixample, nace Restaurante Chila con una visión clara: revivir los sabores legendarios de la China imperial, fusionándolos con la sofisticación de la alta cocina contemporánea.
               </p>
               <p>
-                Nuestra filosofía culinaria respeta las técnicas ancestrales del wok y el dim sum, 
-                utilizando ingredientes locales frescos de la más alta calidad. Cada plato cuenta una historia, 
-                desde las bulliciosas calles de Shanghai hasta los tranquilos jardines de Suzhou.
+                Nuestra propuesta culinaria honra las técnicas ancestrales del wok, el arte del dim sum y la filosofía del equilibrio, utilizando ingredientes frescos y locales de la más alta calidad. Cada plato es una travesía sensorial que conecta el bullicio de Shanghai con la serenidad de los jardines de Suzhou.
+              </p>
+              <p>
+                En Chila, no solo cocinamos comida: narramos historias, evocamos memorias y celebramos la cultura a través del sabor.
               </p>
             </div>
 
