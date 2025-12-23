@@ -74,7 +74,7 @@ export default function Footer() {
                style={{ border: 0 }} 
                allowFullScreen 
                loading="lazy"
-               className="grayscale opacity-80 hover:grayscale-0 hover:opacity-100 transition-all duration-500"
+               className="hover:shadow-lg transition-shadow duration-500"
              ></iframe>
              <div className="absolute bottom-2 left-2 bg-black/70 px-2 py-1 text-xs rounded text-white pointer-events-none">
                 Gran Via de les Germanies, 12

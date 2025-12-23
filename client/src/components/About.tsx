@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import chefImg from "@assets/stock_images/chinese_chef_portrai_e225680b.jpg";
+import chefImg from "@assets/Screenshot_20251223-181605_(1)_1766528208977.jpg";
 
 export default function About() {
   return (
@@ -41,7 +41,7 @@ export default function About() {
               </p>
               <div className="flex items-center gap-4 mt-4">
                 <div className="h-[1px] w-12 bg-primary"></div>
-                <span className="text-white font-medium">Chef Li Wei, Ejecutivo</span>
+                <span className="text-white font-medium">Chef Zhang Yuxuan (张宇轩), Ejecutivo</span>
               </div>
             </div>
           </motion.div>
