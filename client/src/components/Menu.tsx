@@ -7,6 +7,30 @@ import { Badge } from "@/components/ui/badge";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
 import kungPaoImg from "@assets/Screenshot_20251223-144903_(1)_1766528406743.jpg";
 
+// Entradas
+import lotusChips from "@assets/Screenshot_20251223-144853_(1)_1766529262214.jpg";
+import dimSum from "@assets/Screenshot_20251223-183519_(2)_1766529613712.jpg";
+import dimSumVerde from "@assets/Screenshot_20251223-183508_(1)_1766529613834.jpg";
+
+// Platos Fuertes
+import arrozFrito from "@assets/Screenshot_20251223-144935_(1)_1766529262069.jpg";
+import sopaNoodles from "@assets/Screenshot_20251223-144859_(1)_1766529262100.jpg";
+import berenjenasVerduras from "@assets/Screenshot_20251223-144849_(1)_1766529262287.jpg";
+import pato from "@assets/Screenshot_20251223-144832_(1)_1766529262403.jpg";
+import gambas from "@assets/Screenshot_20251223-144828_(1)_1766529262477.jpg";
+import tofuVerduras from "@assets/Screenshot_20251223-144826_(1)_1766529262518.jpg";
+import polloVerduras from "@assets/Screenshot_20251223-144818_(1)_1766529262597.jpg";
+
+// Postres
+import patoSalsaNegra from "@assets/Screenshot_20251223-144823_(1)_1766529262557.jpg";
+import mochis from "@assets/Screenshot_20251223-183516_(1)_1766529613794.jpg";
+import dumplingRosa from "@assets/Screenshot_20251223-183519_(1)_1766529613756.jpg";
+
+// Bebidas
+import licoresChinos from "@assets/Screenshot_20251223-183551_(1)_1766529613495.jpg";
+import bobaTeUva from "@assets/Screenshot_20251223-183626_(1)_1766529613630.jpg";
+import bobasVariadas from "@assets/Screenshot_20251223-183622_(1)_1766529613672.jpg";
+
 type MenuItem = {
   id: string;
   name: string;
@@ -19,26 +43,31 @@ type MenuItem = {
 
 const menuItems: Record<string, MenuItem[]> = {
   starters: [
-    { id: "s1", name: "Dim Sum Imperial", description: "Selección de 4 piezas rellenas de gambas y cerdo ibérico", price: "12€", tags: ["gluten-free"] },
-    { id: "s2", name: "Rollitos de Pato Pekín", description: "Crujientes rollitos rellenos de pato asado y verduras", price: "10€", isChefSpecial: true },
-    { id: "s3", name: "Sopa Wonton", description: "Caldo claro de pollo con wontons de langostinos", price: "9€" },
+    { id: "s1", name: "Dim Sum Imperial", description: "Selección de 4 piezas rellenas de gambas y cerdo ibérico", price: "12€", tags: ["gluten-free"], image: dimSum },
+    { id: "s2", name: "Lotus Chips Crujiente", description: "Rodajas de loto frito con especias sichuan y cebollino", price: "10€", isChefSpecial: true, image: lotusChips },
+    { id: "s3", name: "Dim Sum Verde", description: "Dumplings al vapor rellenos de verduras y camarones", price: "9€", image: dimSumVerde },
     { id: "s4", name: "Edamame Trufado", description: "Vainas de soja salteadas con aceite de trufa y sal maldón", price: "8€", tags: ["vegan", "gluten-free"] },
   ],
   mains: [
-    { id: "m1", name: "Pato Laqueado Pekín", description: "Servido con crepes, cebollino y salsa hoisin casera (Para 2)", price: "45€", isChefSpecial: true },
-    { id: "m2", name: "Ternera Szechuan", description: "Tiras de ternera crujiente con salsa picante y pimienta de Sichuan", price: "22€", tags: ["spicy"] },
-    { id: "m3", name: "Pollo Kung Pao", description: "Clásico salteado con cacahuetes, verduras y chili seco", price: "18€", tags: ["spicy"] },
-    { id: "m4", name: "Berenjenas Yu Xiang", description: "Berenjenas estofadas en salsa de ajo y vinagre negro", price: "16€", tags: ["vegan"] },
+    { id: "m1", name: "Pato Laqueado Pekín", description: "Pato glaseado con salsa hoisin, cebollino y especias (Para 2)", price: "45€", isChefSpecial: true, image: pato },
+    { id: "m2", name: "Arroz Frito Especial", description: "Arroz salteado con camarones, pollo y verduras frescas", price: "18€", image: arrozFrito },
+    { id: "m3", name: "Pollo Kung Pao", description: "Clásico salteado con cacahuetes, verduras y chili seco", price: "18€", tags: ["spicy"], image: kungPaoImg },
+    { id: "m4", name: "Berenjenas Yu Xiang", description: "Berenjenas estofadas en salsa de ajo, vinagre negro y verduras", price: "16€", tags: ["vegan"], image: berenjenasVerduras },
+    { id: "m5", name: "Gambas al Wok", description: "Camarones salteados con verduras crujientes y salsa agridulce", price: "22€", image: gambas },
+    { id: "m6", name: "Sopa de Fideos con Carne", description: "Fideos tiernos en caldo aromático con carne y hierbas frescas", price: "14€", image: sopaNoodles },
+    { id: "m7", name: "Tofu Mapo a la Sichuan", description: "Tofu sedoso en salsa roja picante con pimienta de Sichuan", price: "15€", tags: ["spicy", "vegan"], image: tofuVerduras },
+    { id: "m8", name: "Pollo con Verduras", description: "Pollo tierno salteado con brócoli, pimiento y salsa hoisin", price: "17€", image: polloVerduras },
   ],
   desserts: [
-    { id: "d1", name: "Mochi de Té Verde", description: "Pastel de arroz glutinoso relleno de helado de matcha", price: "7€", tags: ["gluten-free"] },
-    { id: "d2", name: "Plátano Frito", description: "Con helado de vainilla y sirope de caramelo salado", price: "6€" },
-    { id: "d3", name: "Coulant de Sésamo Negro", description: "Volcán de chocolate blanco y sésamo negro", price: "9€", isChefSpecial: true },
+    { id: "d1", name: "Mochis de Frutas", description: "Pastelillos de arroz glutinoso con relleno de frutas tropicales", price: "7€", tags: ["gluten-free"], image: mochis },
+    { id: "d2", name: "Dumplings Dulces Rosa", description: "Dumplings rellenos de pasta de judías rojas y azúcar", price: "8€", image: dumplingRosa },
+    { id: "d3", name: "Pato Glaseado Dulce", description: "Postre inspirado en el pato pekín con chocolate y salsa negra", price: "9€", isChefSpecial: true, image: patoSalsaNegra },
   ],
   drinks: [
-    { id: "dr1", name: "Té Jazmín Imperial", description: "Té verde aromático con flores de jazmín", price: "4€" },
-    { id: "dr2", name: "Cerveza Tsingtao", description: "Cerveza lager china premium", price: "3.5€" },
-    { id: "dr3", name: "Cóctel Dragón Rojo", description: "Vodka, litchi, frambuesa y un toque de chile", price: "12€" },
+    { id: "dr1", name: "Licores Tradicionales Chinos", description: "Selección de bebidas alcohólicas auténticas de China", price: "15€", image: licoresChinos },
+    { id: "dr2", name: "Boba Tea Uva", description: "Té con perlas de tapioca y sabor a uva fresca", price: "6€", image: bobaTeUva },
+    { id: "dr3", name: "Bebidas Boba Variadas", description: "Mezcla de bebidas de tapioca con frutas naturales", price: "6.5€", image: bobasVariadas },
+    { id: "dr4", name: "Té Jazmín Imperial", description: "Té verde aromático con flores de jazmín auténticas", price: "4€" },
   ],
 };
 
@@ -137,8 +166,18 @@ export default function MenuSection() {
               {menuItems[activeTab]?.map((item) => (
                 <div 
                   key={item.id} 
-                  className="group flex flex-col md:flex-row md:items-center justify-between border-b border-white/5 pb-6 hover:bg-white/5 p-4 rounded-lg transition-colors"
+                  className="group flex flex-col md:flex-row gap-6 md:items-center justify-between border-b border-white/5 pb-6 hover:bg-white/5 p-4 rounded-lg transition-colors"
                 >
+                  {item.image && (
+                    <div className="w-full md:w-40 h-40 flex-shrink-0">
+                      <img 
+                        src={item.image} 
+                        alt={item.name}
+                        className="w-full h-full object-cover rounded-lg shadow-lg group-hover:shadow-2xl transition-shadow duration-300"
+                      />
+                    </div>
+                  )}
+                  
                   <div className="flex-1">
                     <div className="flex items-center gap-3 mb-2">
                       <h3 className="text-xl font-serif text-white group-hover:text-primary transition-colors">
@@ -150,20 +189,20 @@ export default function MenuSection() {
                         </Badge>
                       )}
                     </div>
-                    <p className="text-muted-foreground font-light text-sm md:text-base">
+                    <p className="text-muted-foreground font-light text-sm md:text-base mb-4">
                       {item.description}
                     </p>
-                  </div>
-                  
-                  <div className="flex items-center justify-between md:justify-end gap-6 mt-4 md:mt-0 w-full md:w-auto">
-                    <div className="flex gap-2">
-                      {item.tags?.map((tag) => (
-                        <TagIcon key={tag} type={tag} />
-                      ))}
+                    
+                    <div className="flex items-center justify-between gap-6">
+                      <div className="flex gap-2">
+                        {item.tags?.map((tag) => (
+                          <TagIcon key={tag} type={tag} />
+                        ))}
+                      </div>
+                      <span className="text-xl font-bold text-secondary font-serif">
+                        {item.price}
+                      </span>
                     </div>
-                    <span className="text-xl font-bold text-secondary font-serif">
-                      {item.price}
-                    </span>
                   </div>
                 </div>
               ))}
