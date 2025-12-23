@@ -1,0 +1,74 @@
+import { motion } from "framer-motion";
+import chefImg from "@assets/stock_images/chinese_chef_portrai_e225680b.jpg";
+
+export default function About() {
+  return (
+    <section id="about" className="py-24 bg-background relative overflow-hidden">
+      <div className="container mx-auto px-4">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+          
+          {/* Text Content */}
+          <motion.div
+            initial={{ opacity: 0, x: -50 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.8 }}
+          >
+            <span className="text-secondary font-medium tracking-widest uppercase text-sm">
+              Nuestra Historia
+            </span>
+            <h2 className="text-4xl md:text-5xl font-serif font-bold text-white mt-4 mb-8">
+              Tradición Milenaria, <br />
+              <span className="text-primary">Experiencia Moderna</span>
+            </h2>
+            
+            <div className="space-y-6 text-muted-foreground text-lg font-light leading-relaxed">
+              <p>
+                Fundado en el vibrante barrio de L'Eixample, Restaurante Chila nació con una misión clara: 
+                traer los sabores auténticos de la China imperial a Valencia, fusionándolos con 
+                la elegancia de la alta cocina contemporánea.
+              </p>
+              <p>
+                Nuestra filosofía culinaria respeta las técnicas ancestrales del wok y el dim sum, 
+                utilizando ingredientes locales frescos de la más alta calidad. Cada plato cuenta una historia, 
+                desde las bulliciosas calles de Shanghai hasta los tranquilos jardines de Suzhou.
+              </p>
+            </div>
+
+            <div className="mt-12 p-6 border border-white/10 bg-white/5 rounded-lg inline-block">
+              <p className="text-xl font-serif italic text-secondary mb-2">
+                "La cocina no es solo comida, es el lenguaje con el que expresamos nuestra cultura y amor."
+              </p>
+              <div className="flex items-center gap-4 mt-4">
+                <div className="h-[1px] w-12 bg-primary"></div>
+                <span className="text-white font-medium">Chef Li Wei, Ejecutivo</span>
+              </div>
+            </div>
+          </motion.div>
+
+          {/* Image Content */}
+          <motion.div
+            initial={{ opacity: 0, scale: 0.9 }}
+            whileInView={{ opacity: 1, scale: 1 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.8 }}
+            className="relative"
+          >
+            <div className="absolute top-4 -left-4 w-full h-full border-2 border-secondary/30 rounded-lg z-0" />
+            <div className="relative z-10 overflow-hidden rounded-lg shadow-2xl">
+              <img 
+                src={chefImg} 
+                alt="Chef Li Wei en la cocina" 
+                className="w-full h-[600px] object-cover hover:scale-105 transition-transform duration-700"
+              />
+              <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 to-transparent p-8">
+                <h3 className="text-2xl font-serif text-white">Maestría en cada detalle</h3>
+              </div>
+            </div>
+          </motion.div>
+
+        </div>
+      </div>
+    </section>
+  );
+}
